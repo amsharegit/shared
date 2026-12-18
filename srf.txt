@@ -1,0 +1,324 @@
+FZHW52 PHFO 181856
+SRFHFO
+
+Surf Zone Forecast for Hawaii
+National Weather Service Honolulu HI
+856 AM HST Fri Dec 18 2026
+
+.DISCUSSION...
+A moderate to large size, long period northwest swell will fill in 
+through the day. This will lift north facing shore surf to High Surf 
+Warning thresholds. This swell will also push surf to near warning 
+levels along west-facing shores. This swell will progressively decline
+through the weekend as it shifts more northerly Sunday. A larger, 
+long period northwest swell will build in Tuesday and peak Wednesday. 
+If this swell comes in at the predicted moderate to near large size 
+heights, north and west surf will achieve warning levels during the 
+middle of next week.
+
+East-facing shores will experience rough surf early today due to 
+the recent fresh to locally strong trades. East shore surf will 
+subside a touch later today in response to slightly weaker trades,
+then rebound this weekend. Surf along south-facing shores will 
+remain tiny to small size.
+
+
+HIZ003-029>031-192000-
+Kauai-
+856 AM HST Fri Dec 18 2026
+
+...HIGH SURF WARNING FOR NORTH AND WEST FACING SHORES...
+
+__________________________________________________________________
+                       Today                     Saturday
+
+Shores                  Surf                       Surf     
+                     AM     PM                  AM     PM 
+__________________________________________________________________
+
+North Facing       22-26  22-26               10-14   8-12 
+West Facing        15-20  15-20                7-10    4-6 
+South Facing         1-3    1-3                 1-3    1-3
+East Facing          4-6    4-6                 4-6    4-6 
+                                                                  
+
+.REST OF TODAY...
+Weather.....................Partly sunny. Scattered showers. 
+High Temperature............In the mid 80s. 
+Winds.......................East winds around 10 mph.
+Tides...
+   Hanalei Bay..............High 1.2 feet 08:43 AM HST.
+                            Low 0.0 feet 03:41 PM HST.
+   Nawiliwili...............High 1.1 feet 09:44 AM HST.
+                            Low 0.0 feet 05:03 PM HST. 
+Sunrise.....................7:10 AM HST. 
+Sunset......................5:58 PM HST.
+
+.TONIGHT...
+Weather.....................Mostly cloudy until 12 AM, then partly 
+                            cloudy. Scattered showers. 
+Low Temperature.............In the lower 70s. 
+Winds.......................East winds 10 to 15 mph.
+Tides...
+   Hanalei Bay..............High 1.8 feet 11:47 PM HST.
+   Nawiliwili...............High 1.7 feet 12:48 AM HST.
+
+.SATURDAY...
+Weather.....................Mostly sunny. Isolated showers. 
+High Temperature............In the mid 80s. 
+Winds.......................East winds around 15 mph.
+Tides...
+   Hanalei Bay..............Low 0.7 feet 06:09 AM HST.
+                            High 1.0 feet 09:38 AM HST.
+                            Low -0.1 feet 04:16 PM HST.
+   Nawiliwili...............Low 0.8 feet 07:31 AM HST.
+                            High 0.9 feet 10:39 AM HST.
+                            Low -0.1 feet 05:38 PM HST. 
+Sunrise.....................7:10 AM HST. 
+Sunset......................5:58 PM HST.
+
+$$
+
+HIZ006-007-009-032>035-192000-
+Oahu-
+856 AM HST Fri Dec 18 2026
+
+...HIGH SURF WARNING FOR NORTH AND WEST FACING SHORES...
+
+__________________________________________________________________
+                       Today                     Saturday
+
+Shores                  Surf                       Surf     
+                     AM     PM                  AM     PM 
+__________________________________________________________________
+
+North Facing       22-26  22-26               10-14   8-12 
+West Facing        15-20  15-20                7-10    4-6 
+South Facing         1-3    1-3                 1-3    1-3
+East Facing          4-6    4-6                 4-6    4-6 
+                                                                  
+
+.REST OF TODAY...
+Weather.....................Partly sunny. Scattered showers. 
+High Temperature............In the lower 80s. 
+Winds.......................East winds around 15 mph.
+Tides...
+   Honolulu.................High 1.1 feet 10:30 AM HST.
+                            Low -0.1 feet 05:20 PM HST.
+   Waianae..................High 1.0 feet 10:50 AM HST.
+                            Low -0.1 feet 05:38 PM HST.
+   Haleiwa..................High 0.9 feet 09:28 AM HST.
+                            Low -0.1 feet 03:15 PM HST.
+   Mokuoloe.................High 1.6 feet 08:20 AM HST.
+                            Low 0.1 feet 04:21 PM HST. 
+Sunrise.....................7:03 AM HST. 
+Sunset......................5:53 PM HST.
+
+.TONIGHT...
+Weather.....................Mostly cloudy until 12 AM, then partly 
+                            cloudy. Scattered showers. 
+Low Temperature.............In the lower 70s. 
+Winds.......................East winds 15 to 20 mph.
+Tides...
+   Honolulu.................High 1.8 feet 12:51 AM HST.
+   Waianae..................High 1.6 feet 01:11 AM HST.
+   Haleiwa..................High 1.4 feet 11:49 PM HST.
+                            Low 0.5 feet 05:22 AM HST.
+   Mokuoloe.................High 1.8 feet 12:14 AM HST.
+                            Low 1.3 feet 05:42 AM HST.
+
+.SATURDAY...
+Weather.....................Mostly sunny. Isolated showers. 
+High Temperature............Around 80. 
+Winds.......................East winds around 15 mph.
+Tides...
+   Honolulu.................Low 0.7 feet 07:27 AM HST.
+                            High 0.9 feet 11:33 AM HST.
+                            Low -0.2 feet 05:55 PM HST.
+   Waianae..................Low 0.7 feet 07:45 AM HST.
+                            High 0.9 feet 11:53 AM HST.
+   Haleiwa..................High 0.7 feet 10:31 AM HST.
+                            Low -0.1 feet 03:50 PM HST.
+   Mokuoloe.................High 1.4 feet 08:58 AM HST.
+                            Low -0.2 feet 04:56 PM HST. 
+Sunrise.....................7:04 AM HST. 
+Sunset......................5:54 PM HST.
+
+$$
+
+HIZ017-018-045>050-192000-
+Maui-
+856 AM HST Fri Dec 18 2026
+
+...HIGH SURF WARNING FOR NORTH FACING SHORES...
+
+__________________________________________________________________
+                       Today                     Saturday
+
+Shores                  Surf                       Surf     
+                     AM     PM                  AM     PM 
+__________________________________________________________________
+
+North Facing       22-26  22-26               10-14   8-12 
+West Facing          4-6    4-6                 2-4    1-3 
+South Facing         1-3    1-3                 1-3    1-3
+East Facing          4-6    4-6                 4-6    4-6 
+                                                                  
+
+.REST OF TODAY...
+Weather.....................Mostly sunny. Isolated showers. 
+High Temperature............In the upper 70s. 
+Winds.......................East winds around 15 mph.
+Tides...
+   Kahului..................High 1.6 feet 08:28 AM HST.
+                            Low 0.1 feet 04:11 PM HST. 
+Sunrise.....................6:56 AM HST. 
+Sunset......................5:48 PM HST.
+
+.TONIGHT...
+Weather.....................Partly cloudy. Scattered showers. 
+Low Temperature.............In the lower 70s. 
+Winds.......................East winds around 15 mph.
+Tides...
+   Kahului..................High 1.8 feet 11:51 PM HST.
+                            Low 1.3 feet 05:24 AM HST.
+
+.SATURDAY...
+Weather.....................Mostly sunny. Isolated showers. 
+High Temperature............In the upper 70s. 
+Winds.......................East winds around 15 mph.
+Tides...
+   Kahului..................High 1.5 feet 09:17 AM HST.
+                            Low -0.1 feet 04:49 PM HST. 
+Sunrise.....................6:57 AM HST. 
+Sunset......................5:49 PM HST.
+
+$$
+
+HIZ052>054-192000-
+Big Island Windward and Southeast-
+856 AM HST Fri Dec 18 2026
+
+__________________________________________________________________
+                       Today                     Saturday
+
+Shores                  Surf                       Surf     
+                     AM     PM                  AM     PM 
+__________________________________________________________________
+
+North Facing         6-8    6-8                 5-7    4-6 
+East Facing          4-6    4-6                 4-6    4-6 
+South Facing         1-3    1-3                 1-3    1-3 
+                                                                  
+
+.REST OF TODAY...
+Weather.....................Partly sunny. Numerous showers. 
+High Temperature............Around 80. 
+Winds.......................East winds around 10 mph.
+Tides...
+   Hilo Bay.................High 1.7 feet 09:33 AM HST.
+                            Low 0.1 feet 04:37 PM HST. 
+Sunrise.....................6:48 AM HST. 
+Sunset......................5:45 PM HST.
+
+.TONIGHT...
+Weather.....................Mostly cloudy. Scattered showers. 
+Low Temperature.............In the upper 60s. 
+Winds.......................East winds around 5 mph.
+Tides...
+   Hilo Bay.................High 2.1 feet 12:00 AM HST.
+                            Low 1.1 feet 05:56 AM HST.
+
+.SATURDAY...
+Weather.....................Mostly sunny. Scattered showers. 
+High Temperature............In the upper 70s. 
+Winds.......................East winds around 10 mph.
+Tides...
+   Hilo Bay.................High 1.6 feet 10:26 AM HST.
+                            Low -0.1 feet 05:17 PM HST. 
+Sunrise.....................6:49 AM HST. 
+Sunset......................5:45 PM HST.
+
+$$
+
+HIZ023-026-051-192000-
+Big Island Leeward-
+856 AM HST Fri Dec 18 2026
+
+__________________________________________________________________
+                       Today                     Saturday
+
+Shores                  Surf                       Surf     
+                     AM     PM                  AM     PM 
+__________________________________________________________________
+
+West Facing          4-6    4-6                 3-5    2-4 
+South Facing         1-3    1-3                 1-3    1-3
+                                                                  
+
+.REST OF TODAY...
+Weather.....................Sunny. Isolated showers. 
+High Temperature............In the lower 80s. 
+Winds.......................Northwest winds around 5 mph.
+Tides...
+   Kona.....................High 1.4 feet 10:11 AM HST.
+                            Low 0.1 feet 05:14 PM HST.
+   Kawaihae.................High 1.2 feet 10:21 AM HST.
+                            Low 0.0 feet 05:12 PM HST. 
+Sunrise.....................6:52 AM HST. 
+Sunset......................5:49 PM HST.
+
+.TONIGHT...
+Weather.....................Partly cloudy. 
+Low Temperature.............In the mid 60s. 
+Winds.......................Southeast winds around 5 mph in the 
+                            evening, becoming light and variable.
+Tides...
+   Kona.....................High 1.6 feet 12:38 AM HST.
+   Kawaihae.................High 1.9 feet 12:42 AM HST.
+
+.SATURDAY...
+Weather.....................Sunny. Isolated showers. 
+High Temperature............In the lower 80s. 
+Winds.......................West winds around 5 mph.
+Tides...
+   Kona.....................Low 0.8 feet 06:33 AM HST.
+                            High 1.2 feet 11:04 AM HST.
+                            Low -0.1 feet 05:54 PM HST.
+   Kawaihae.................Low 0.7 feet 07:23 AM HST.
+                            High 1.0 feet 11:28 AM HST.
+                            Low -0.1 feet 05:53 PM HST. 
+Sunrise.....................6:53 AM HST. 
+Sunset......................5:49 PM HST.
+
+$$
+
+
+__________________________________________________________________
+
+Product Legend: 
+
+Surf:        Height of the surf from trough to crest (face value)
+             in feet.
+
+Tides:       Heights displayed are relative to the Mean Lower Low
+             Water (MLLW) datum in feet.
+
+Surf heights can vary significantly from beach to beach along a
+coastline. Surf larger than the upper end of the range provided in
+the forecast will occur periodically, sometimes up to a few hours
+apart. Expect to encounter rip currents in or near the surf zone,
+with rip current strength increasing with surf size. Swimmers are
+urged to exercise caution at all times and enter the water near a
+lifeguard.
+
+For the latest beach hazard and safety information at individual
+beaches in Hawaii refer to:
+
+https://hawaiibeachsafety.com
+
+__________________________________________________________________
+
+$$
+
+
